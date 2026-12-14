@@ -1,8 +1,14 @@
 #include<iostream>
-using namespace std;
-int main(void)
-{
-    
+#include<cstdlib>
+#included<ctime>
 
-	return 0;
+int main()
+{
+  srand(unsigned int(time(NULL));
+
+  int namber = rand()%52;
+
+  std::cout<<number<<std::endl;
+return 0;
 }
+
