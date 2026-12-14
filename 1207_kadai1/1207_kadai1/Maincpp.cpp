@@ -1,6 +1,6 @@
 #include<iostream>
 #include<cstdlib>
-#included<ctime>
+#include<ctime>
 
 int main()
 {
